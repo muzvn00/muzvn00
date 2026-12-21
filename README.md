@@ -41,11 +41,3 @@
 ## <code>YouTube</code>
 
 <a href="https://www.youtube.com/@muzvn00"><img src="https://img.shields.io/badge/YouTube-Muzvn00-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Muzvn00 on YouTube" /></a>
-
-## <code>Contact Me</code>
-
-<p>
-  <a href="https://www.anasmasti.com"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge" alt="Website" /></a>
-  <a href="https://www.anasmasti.com/contact"><img src="https://img.shields.io/badge/Contact-1F883D?style=for-the-badge" alt="Contact" /></a>
-  <a href="https://x.com/muzvn00"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-</p>
