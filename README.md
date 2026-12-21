@@ -10,6 +10,10 @@
 <b><a href="https://github.com/yovi-labs/screenloom">Screenloom</a></b>
   Turns real app captures into polished Google Play and App Store
   screenshots, in several languages.
+
+<b><a href="https://github.com/muzvn00/angular-migration-monster">Angular Migration Monster</a></b>
+  Upgrades AngularJS and old Angular projects, one major at a time,
+  with a check after every step.
 </pre>
 
 ## <code>Open-Source Angular Libraries</code>
